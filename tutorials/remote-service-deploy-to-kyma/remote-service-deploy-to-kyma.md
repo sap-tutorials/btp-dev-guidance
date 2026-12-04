@@ -9,7 +9,7 @@ author_profile: https://github.com/grego952
 ---
 
 # Deploy and Run the Incident Management Application in the SAP BTP, Kyma Runtime with SAP S/4HANA Cloud Backend
-<!-- description --> This tutorial shows you how to prepare your application, deploy it to the SAP BTP, Kyma runtime, and test it with SAP S/4HANA Cloud connectivity.
+<!-- description --> This tutorial shows you how to prepare your application, deploy it to the Kyma runtime on SAP platform, and test it with SAP S/4HANA Cloud connectivity.
 
 ### OUT OF MAINTENANCE
 

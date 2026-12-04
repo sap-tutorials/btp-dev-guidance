@@ -314,7 +314,7 @@ The Common Data Model (CDM) is the basis for interoperability and content federa
    ]
    ```
 
-#### Build the images and deploy your application in SAP BTP, Kyma runtime
+#### Build the images and deploy your application in Kyma runtime on SAP platform
 
 1. Build the UI deployer image:
 

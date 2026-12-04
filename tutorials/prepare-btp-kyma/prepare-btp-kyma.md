@@ -1,6 +1,6 @@
 ---
 title: Prepare for Deployment in the SAP BTP, Kyma Runtime
-description: Learn how to set up the SAP BTP, Kyma runtime for deploying CAP applications.
+description: Learn how to set up the Kyma runtime on SAP platform for deploying CAP applications.
 parser: v2
 auto_validation: true
 time: 30
@@ -83,9 +83,9 @@ Do the following steps to add the entitlements.
 
 6. Choose **Save**.
 
-### Enable SAP BTP, Kyma runtime
+### Enable Kyma runtime on SAP platform
 
-Let's enable your subaccount to use the SAP BTP, Kyma runtime.
+Let's enable your subaccount to use the Kyma runtime on SAP platform.
 
 1. Navigate to your subaccount and choose **Enable Kyma** under the **Kyma Environment** tab.
 
@@ -187,7 +187,7 @@ The creation of the database instance can take some minutes to complete.
 
 ### Add the SAP BTP Operator module for your Kyma cluster
 
-You need the SAP BTP Operator module to map your SAP HANA Cloud service instance to the Kyma cluster. The module is added by default when you enable the SAP BTP, Kyma runtime. Follow these steps to make sure it's enabled:
+You need the SAP BTP Operator module to map your SAP HANA Cloud service instance to the Kyma cluster. The module is added by default when you enable the Kyma runtime on SAP platform. Follow these steps to make sure it's enabled:
 
 1. Navigate to your subaccount and choose **Dashboard URL** under the **Kyma Environment** tab.
 
