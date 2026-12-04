@@ -9,7 +9,7 @@ author_profile: https://github.com/grego952
 ---
 
 # Install a Mock Server in the SAP BTP, Kyma Runtime
-<!-- description --> This tutorial shows you how to install a mock server in the SAP BTP, Kyma runtime using Visual Studio Code and how to create a destination to the mock server in your SAP BTP subaccount.
+<!-- description --> This tutorial shows you how to install a mock server in the Kyma runtime on SAP platform using Visual Studio Code and how to create a destination to the mock server in your SAP BTP subaccount.
 
 ### OUT OF MAINTENANCE
 
