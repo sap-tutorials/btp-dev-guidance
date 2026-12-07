@@ -9,7 +9,7 @@ author_profile: https://github.com/grego952
 ---
 
 # Deploy and Run the Incident Management Application in the SAP BTP, Kyma Runtime with a Mock Server
-<!-- description --> Learn how to deploy the Incident Management application in the SAP BTP, Kyma runtime and test it with the mock server that you've installed.
+<!-- description --> Learn how to deploy the Incident Management application in the Kyma runtime on SAP platform and test it with the mock server that you've installed.
 
 ### OUT OF MAINTENANCE
 

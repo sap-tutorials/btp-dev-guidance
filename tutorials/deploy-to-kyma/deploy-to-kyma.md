@@ -1,6 +1,6 @@
 ---
 title: Deploy in SAP BTP, Kyma Runtime
-description: This tutorial shows you how to deploy your CAP application in SAP BTP, Kyma runtime.
+description: This tutorial shows you how to deploy your CAP application in Kyma runtime on SAP platform.
 keywords: cap 
 parser: v2
 auto_validation: true
@@ -14,7 +14,7 @@ author_profile: https://github.com/grego952
 
 ## You will learn
 
-- How to deploy your CAP application in SAP BTP, Kyma runtime.
+- How to deploy your CAP application in Kyma runtime on SAP platform.
 
 ## Prerequisites
 
@@ -36,16 +36,16 @@ author_profile: https://github.com/grego952
 
 ### Introduction
 
-SAP BTP, Kyma runtime is a cloud-native application runtime that combines the power of Kubernetes with a set of best-in-class tools and open-source components that empower you to develop, run, and operate secure and scalable cloud-native applications. Detailed information is available at [Kyma Environment](https://help.sap.com/docs/btp/sap-business-technology-platform/kyma-environment).
+Kyma runtime on SAP platform is a cloud-native application runtime that combines the power of Kubernetes with a set of best-in-class tools and open-source components that empower you to develop, run, and operate secure and scalable cloud-native applications. Detailed information is available at [Kyma Environment](https://help.sap.com/docs/btp/sap-business-technology-platform/kyma-environment).
 
-The files of the SAP BTP, Kyma runtime are provided as a container image. In addition, since the containers run on Kubernetes, their configuration is described by Kubernetes resources.
+The files of the Kyma runtime on SAP platform are provided as a container image. In addition, since the containers run on Kubernetes, their configuration is described by Kubernetes resources.
 
 Hence, you need two kinds of artifacts to run applications on Kubernetes:
 
 - Container images
 - Kubernetes resources
 
-You start by building your project as container images and push those images to a container registry of your choice. Then, you add a [CAP Helm chart](https://cap.cloud.sap/docs/guides/deployment/deploy-to-kyma#about-cap-helm) to your project. As a last step, you deploy the Helm chart to your Kyma resources, where service instances of SAP BTP services are created and pods pull the previously created container images from the container registry.
+You start by building your project as container images and push those images to a container registry of your choice. Then, you add a [CAP Helm chart](https://cap.cloud.sap/docs/guides/deploy/to-kyma#about-cap-helm) to your project. As a last step, you deploy the Helm chart to your Kyma resources, where service instances of SAP BTP services are created and pods pull the previously created container images from the container registry.
 
 ### Install kubectl
 
