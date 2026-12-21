@@ -1,0 +1,13 @@
+[VALIDATE_10]
+###Rule
+single-choice
+
+###Question
+What is the name of the folder that holds the helm configuration?
+
+###Match
+@stored-in-ims
+[ ] srv
+[ ] chart
+[ ] data
+[VALIDATE_10]

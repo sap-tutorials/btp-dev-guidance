@@ -1,0 +1,13 @@
+[VALIDATE_3]
+###Rule
+single-choice
+
+###Question
+Which service plan of the SAP S/4HANA Cloud Extensibility service do you need for generic access for SAP S/4HANA Cloud APIs?
+
+###Match
+@stored-in-ims
+[ ] messaging
+[ ] api-access
+[ ] cloud-access
+[VALIDATE_3]

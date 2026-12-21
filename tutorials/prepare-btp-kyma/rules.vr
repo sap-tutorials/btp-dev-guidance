@@ -1,0 +1,13 @@
+[VALIDATE_6]
+###Rule
+single-choice
+
+###Question
+Which module do you need to enable for your Kyma cluster so you can map your SAP HANA Cloud service instance to it?
+
+###Match
+@stored-in-ims
+[ ] btp-operator
+[ ] serverless
+[ ] application-connector
+[VALIDATE_6]

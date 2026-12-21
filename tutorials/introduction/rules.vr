@@ -1,0 +1,12 @@
+[VALIDATE_6]
+###Rule
+single-choice
+
+###Question
+The free tier model includes unlimited service plans within SAP BTP.
+
+###Match
+@stored-in-ims
+[ ] True
+[ ] False
+[VALIDATE_6]
