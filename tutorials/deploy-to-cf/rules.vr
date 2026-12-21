@@ -1,0 +1,13 @@
+[VALIDATE_4]
+###Rule
+single-choice
+
+###Question
+Which is the correct command for generating the mta.yaml deployment descriptor?
+
+###Match
+@stored-in-ims
+[ ] mta add cds
+[ ] cds add mta
+[ ] add cds mta
+[VALIDATE_4]

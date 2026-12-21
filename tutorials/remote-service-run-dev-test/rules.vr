@@ -1,0 +1,13 @@
+[VALIDATE_2]
+###Rule
+single-choice
+
+###Question
+Which command starts the mock server locally?
+
+###Match
+@stored-in-ims
+[ ] API_BUSINESS_PARTNER cds mock
+[ ] cds API_BUSINESS_PARTNER mock
+[ ] cds mock API_BUSINESS_PARTNER
+[VALIDATE_2]

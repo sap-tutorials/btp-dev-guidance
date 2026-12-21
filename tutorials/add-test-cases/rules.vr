@@ -1,0 +1,13 @@
+[VALIDATE_3]
+###Rule
+single-choice
+
+###Question
+Which command do you have to run in the terminal to test the application?
+
+###Match
+@stored-in-ims
+[ ] test npm run (Node.js) OR verify mvn (Java)
+[ ] run npm test (Node.js) OR run mvn verify (Java)
+[ ] npm run test (Node.js) OR mvn verify (Java)
+[VALIDATE_3]

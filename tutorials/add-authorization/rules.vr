@@ -1,0 +1,13 @@
+[VALIDATE_3]
+###Rule
+multiple-choice
+
+###Question
+What can you do if you have the support role?
+
+###Match
+@stored-in-ims
+[ ] View and change incidents
+[ ] Audit logs
+[ ] View and change customers
+[VALIDATE_3]

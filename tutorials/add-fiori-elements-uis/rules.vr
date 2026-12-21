@@ -1,0 +1,14 @@
+[VALIDATE_2]
+
+###Rule
+single-choice
+
+###Question
+Which SAP Fiori Elements template did you use to generate the UI of the app:
+
+###Match
+@stored-in-ims
+[ ] Analytical List Page
+[ ] Custom Page
+[ ] List Report Page
+[VALIDATE_2]

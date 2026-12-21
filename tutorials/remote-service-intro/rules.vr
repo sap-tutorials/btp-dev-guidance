@@ -1,0 +1,13 @@
+[VALIDATE_5]
+###Rule
+single-choice
+
+###Question
+In the current scenario, which system provides the list of customers shown in the value help of the Customer field?
+
+###Match
+@stored-in-ims
+[ ] SAP BTP
+[ ] SAP S/4HANA Cloud
+[ ] SAP BTP, Cloud Foundry runtime
+[VALIDATE_5]

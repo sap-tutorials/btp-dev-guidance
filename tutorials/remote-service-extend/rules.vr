@@ -1,0 +1,13 @@
+[VALIDATE_3]
+###Rule
+single-choice
+
+###Question
+What's the format of the API specification file that you downloaded from the SAP Business Accelerator Hub?
+
+###Match
+@stored-in-ims
+[ ] JSON
+[ ] YAML
+[ ] EDMX
+[VALIDATE_3]

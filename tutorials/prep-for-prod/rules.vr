@@ -1,0 +1,13 @@
+[VALIDATE_3]
+###Rule
+single-choice
+
+###Question
+Which file holds the SAP Authorization and Trust Management service security configuration for the INCIDENT-MANAGEMENT project?
+
+###Match
+@stored-in-ims
+[ ] xs-security.json
+[ ] package.json
+[ ] manifest.json
+[VALIDATE_3]

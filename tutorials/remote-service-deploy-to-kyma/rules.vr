@@ -1,0 +1,13 @@
+[VALIDATE_2]
+###Rule
+single-choice
+
+###Question
+What is the name of the JSON file that holds all communication arrangement properties for the Incident Management application?
+
+###Match
+@stored-in-ims
+[ ] xs-security.json
+[ ] bupa.json
+[ ] manifest.json
+[VALIDATE_2]

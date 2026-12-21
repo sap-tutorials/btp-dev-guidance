@@ -1,0 +1,13 @@
+[VALIDATE_6]
+###Rule
+single-choice
+
+###Question
+What is the response code showing a successfull connection to the mock server?
+
+###Match
+@stored-in-ims
+[ ] 200 OK
+[ ] 401 Unauthorized
+[ ] 302 Found
+[VALIDATE_6]
