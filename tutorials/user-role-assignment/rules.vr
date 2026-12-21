@@ -1,0 +1,14 @@
+[VALIDATE_3]
+###Rule
+single-choice
+
+###Question
+What are the names of the role collections that are created in your SAP BTP account as part of your application's deployment?
+
+###Match
+@stored-in-ims
+[ ] support
+[ ] bob
+[ ] admin
+[ ] alice
+[VALIDATE_3]

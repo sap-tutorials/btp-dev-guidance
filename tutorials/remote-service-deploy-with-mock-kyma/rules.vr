@@ -1,0 +1,13 @@
+[VALIDATE_2]
+###Rule
+single-choice
+
+###Question
+Where in the SAP BTP cockpit can you find the API endpoint for logging in to your SAP BTP subaccount?
+
+###Match
+@stored-in-ims
+[ ] Security section
+[ ] Overview section
+[ ] Connectivity section
+[VALIDATE_2]

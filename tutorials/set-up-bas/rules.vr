@@ -1,0 +1,13 @@
+[VALIDATE_4]
+###Rule
+single-choice
+
+###Question
+What type of application did you create?
+
+###Match
+@stored-in-ims
+[ ] Full Stack Application Using Productivity Tools
+[ ] SAP HANA Native Application
+[ ] Full Stack Cloud Application
+[VALIDATE_4]
